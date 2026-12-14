@@ -29,29 +29,40 @@ Internet access is normally needed to download the project, software and Python 
 
 ## 2. Download and open the project
 
-**ZIP method.** Open the repository page, select **Code → Download ZIP**, and extract the archive. If your instructor provides a ZIP, extract that copy instead. Open the folder that directly contains `app.py` and `requirements.txt`. [CyberDevOps repository](https://github.com/Abdoae35/CyberDevOps)
+**ZIP method.** Open the repository page, select **Code → Download ZIP**, and extract the archive. If your instructor provides a ZIP, extract that copy instead. Open the folder that directly contains `app.py` and `requirements.txt`. [CSProject repository](https://github.com/Andrew345-ux/CSProject)
 
 **Git method.** Open a terminal in the folder where you want to store the project and run:
 
 ```bash
-git clone https://github.com/Abdoae35/CyberDevOps.git
-cd CyberDevOps
+git clone https://github.com/Andrew345-ux/CSProject.git
+cd CSProject
 ```
 
 Run the remaining commands from the project root. In VS Code, open the folder with **File → Open Folder**, then choose **Terminal → New Terminal**. You can also use `cd "path to the project folder"` in an existing terminal. On Windows CMD, use `cd /d "path to the project folder"` if the folder is on another drive. Check that `dir` on Windows or `ls` on macOS/Linux lists both `app.py` and `requirements.txt`.
 
 ## 3. First-time setup on Windows
 
-Open **Command Prompt (CMD)** in the project root. Check Python and pip:
+### Using VS Code Terminal (Recommended)
+
+1. Open the extracted or cloned project folder in VS Code (**File → Open Folder**, selecting the folder that contains `app.py` and `requirements.txt`).
+2. Open the integrated terminal (**Terminal → New Terminal**, or press `` Ctrl + ` ``).
+3. Check Python, create `.venv`, install dependencies, run tests, and start the dashboard. Calling `.\.venv\Scripts\python.exe` directly works in VS Code's default **PowerShell** terminal without needing to change Windows execution policy:
+
+```powershell
+python --version
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pytest -v
+.\.venv\Scripts\python.exe -m streamlit run app.py --server.address=127.0.0.1
+```
+
+### Command Prompt (CMD) alternative
+
+If you prefer **Command Prompt (CMD)** instead of PowerShell, open CMD in the project root and run:
 
 ```cmd
 python --version
 python -m pip --version
-```
-
-Create a virtual environment. This keeps the project packages separate from other Python projects. Then activate it, install the packages, run the tests and start the dashboard:
-
-```cmd
 python -m venv .venv
 .venv\Scripts\activate.bat
 python -m pip install -r requirements.txt
@@ -59,21 +70,7 @@ python -m pytest -v
 python -m streamlit run app.py --server.address=127.0.0.1
 ```
 
-### PowerShell alternatives
-
-In PowerShell, activate the same environment with:
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-If PowerShell blocks activation, use the environment's Python directly. These commands work after you have created `.venv`, and they require no change to the execution policy:
-
-```powershell
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m pytest -v
-.\.venv\Scripts\python.exe -m streamlit run app.py --server.address=127.0.0.1
-```
+*(In PowerShell, you can also activate with `.\.venv\Scripts\Activate.ps1` if script execution is enabled.)*
 
 ## 4. First-time setup on macOS or Linux
 
@@ -100,11 +97,19 @@ On the original development machine, `~/venv` already contains the project's pac
 
 ## 5. Open, stop and restart the dashboard
 
-After Streamlit starts, open [http://localhost:8501](http://localhost:8501) or use [http://127.0.0.1:8501](http://127.0.0.1:8501). If the terminal shows a different local port, use the URL printed there. Keep the terminal open while using the dashboard. To stop the server, press **Ctrl+C** in that terminal.
+On the **first run**, Streamlit may display a welcome prompt asking for an email address—simply press **Enter** (leave it blank) to skip it once and start the server.
 
-On later sessions, open a terminal in the project root and reuse the environment. Package installation is a one-time step for each virtual environment.
+After Streamlit starts, open [http://localhost:8501](http://localhost:8501) or [http://127.0.0.1:8501](http://127.0.0.1:8501) (or `Ctrl + Click` the URL printed in the VS Code terminal). If the terminal shows a different local port, use the URL printed there. Keep the terminal open while using the dashboard. To stop the server, press **Ctrl+C** in that terminal.
 
-**Windows CMD**
+On later sessions, open the project in VS Code (**Terminal → New Terminal**) or a system terminal in the project root and reuse the environment. Package installation is a one-time step for each virtual environment.
+
+**Windows (VS Code PowerShell — Recommended)**
+
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run app.py --server.address=127.0.0.1
+```
+
+**Windows (CMD)**
 
 ```cmd
 .venv\Scripts\activate.bat
