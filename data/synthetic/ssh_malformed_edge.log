@@ -1,0 +1,15 @@
+Nov 15 11:00:00 lab-ssh-01 sshd[30101]: Accepted publickey for backup_svc from 192.0.2.10 port 49200 ssh2
+Feb 30 11:01:00 lab-ssh-01 sshd[30102]: Failed password for app_user from 198.51.100.50 port 51001 ssh2
+Nov 15 25:61:00 lab-ssh-01 sshd[30103]: Failed password for app_user from 198.51.100.50 port 51002 ssh2
+
+Nov 15 11:02:10 lab-ssh-01 sshd[30104]: Failed password for app_user
+Nov 15 11:05:01 lab-ssh-01 CRON[30110]: (root) CMD (/usr/sbin/logrotate /etc/logrotate.conf)
+Nov 15 11:06:15 lab-ssh-01 sshd[30115]: Failed password for deploy_bot from 999.999.999.999 port 51010 ssh2
+Nov 15 11:07:00 lab-ssh-01 sshd[30120]: Failed password for app_user from 198.51.100.50 port 51020 ssh2
+   
+Nov 15 11:08:00 lab-ssh-01 sshd[30121]: Failed password for  from 198.51.100.50 port 51021 ssh2
+Nov 15 11:08:05 lab-ssh-01 sshd[30121]: Received disconnect from 198.51.100.50 port 51021:11: Bye Bye [preauth]
+@@CORRUPTED_LOG_FRAGMENT_NO_HEADER_sshd_Failed_password@@
+Nov 15 11:10:00 lab-ssh-01 sudo[30130]: lab_operator : TTY=pts/0 ; PWD=/home/lab_operator ; USER=root ; COMMAND=/usr/bin/systemctl status ssh
+Xyz 15 11:12:00 lab-ssh-01 sshd[30135]: Accepted password for app_user from 192.0.2.21 port 51030 ssh2
+Nov 15 11:15:00 lab-ssh-01 sshd[30140]: Accepted password for lab_operator from 192.0.2.44 port 51040 ssh2

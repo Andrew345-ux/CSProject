@@ -1,0 +1,30 @@
+Nov 14 09:00:10 lab-ssh-01 sshd[20101]: Failed password for invalid user legacy_admin from 198.51.100.10 port 53001 ssh2
+Nov 14 09:00:20 lab-ssh-01 sshd[20102]: Failed password for invalid user legacy_admin from 198.51.100.10 port 53002 ssh2
+Nov 14 09:00:30 lab-ssh-01 sshd[20103]: Failed password for invalid user legacy_admin from 198.51.100.10 port 53003 ssh2
+Nov 14 09:00:40 lab-ssh-01 sshd[20104]: Failed password for invalid user legacy_admin from 198.51.100.10 port 53004 ssh2
+Nov 14 09:00:50 lab-ssh-01 sshd[20105]: Failed password for invalid user legacy_admin from 198.51.100.10 port 53005 ssh2
+Nov 14 09:01:00 lab-ssh-01 sshd[20106]: Failed password for invalid user legacy_admin from 198.51.100.10 port 53006 ssh2
+Nov 14 09:20:00 lab-ssh-01 sshd[20201]: Failed password for app_user from 198.51.100.20 port 53101 ssh2
+Nov 14 09:23:00 lab-ssh-01 sshd[20202]: Failed password for app_user from 198.51.100.20 port 53102 ssh2
+Nov 14 09:26:00 lab-ssh-01 sshd[20203]: Failed password for app_user from 198.51.100.20 port 53103 ssh2
+Nov 14 09:29:00 lab-ssh-01 sshd[20204]: Failed password for app_user from 198.51.100.20 port 53104 ssh2
+Nov 14 09:32:00 lab-ssh-01 sshd[20205]: Failed password for app_user from 198.51.100.20 port 53105 ssh2
+Nov 14 10:00:05 lab-ssh-01 sshd[20301]: Failed password for deploy_bot from 203.0.113.40 port 54001 ssh2
+Nov 14 10:00:10 lab-ssh-01 sshd[20302]: Failed password for deploy_bot from 203.0.113.40 port 54002 ssh2
+Nov 14 10:00:15 lab-ssh-01 sshd[20303]: Failed password for deploy_bot from 203.0.113.40 port 54003 ssh2
+Nov 14 10:00:20 lab-ssh-01 sshd[20304]: Failed password for deploy_bot from 203.0.113.40 port 54004 ssh2
+Nov 14 10:00:25 lab-ssh-01 sshd[20305]: Failed password for deploy_bot from 203.0.113.40 port 54005 ssh2
+Nov 14 10:00:45 lab-ssh-01 sshd[20306]: Accepted password for deploy_bot from 203.0.113.40 port 54006 ssh2
+Nov 14 10:15:00 lab-ssh-01 sshd[20401]: Failed password for db_maint from 198.51.100.31 port 54101 ssh2
+Nov 14 10:15:05 lab-ssh-01 sshd[20402]: Failed password for db_maint from 198.51.100.31 port 54102 ssh2
+Nov 14 10:15:10 lab-ssh-01 sshd[20403]: Failed password for db_maint from 198.51.100.31 port 54103 ssh2
+Nov 14 10:15:15 lab-ssh-01 sshd[20404]: Failed password for db_maint from 198.51.100.32 port 54201 ssh2
+Nov 14 10:15:20 lab-ssh-01 sshd[20405]: Failed password for db_maint from 198.51.100.32 port 54202 ssh2
+Nov 14 10:15:25 lab-ssh-01 sshd[20406]: Failed password for db_maint from 198.51.100.32 port 54203 ssh2
+Nov 14 10:30:00 lab-ssh-01 sshd[20501]: Failed password for audit_reader from 203.0.113.70 port 55001 ssh2
+Nov 14 10:30:05 lab-ssh-01 sshd[20502]: Failed password for audit_reader from 203.0.113.70 port 55002 ssh2
+Nov 14 10:30:10 lab-ssh-01 sshd[20503]: Failed password for audit_reader from 203.0.113.70 port 55003 ssh2
+Nov 14 10:30:15 lab-ssh-01 sshd[20504]: Failed password for invalid user test_account from 203.0.113.70 port 55004 ssh2
+Nov 14 10:30:20 lab-ssh-01 sshd[20505]: Failed password for invalid user test_account from 203.0.113.70 port 55005 ssh2
+Nov 14 10:30:25 lab-ssh-01 sshd[20506]: Failed password for invalid user test_account from 203.0.113.70 port 55006 ssh2
+Nov 14 10:45:00 lab-ssh-01 sshd[20600]: Accepted publickey for backup_svc from 192.0.2.80 port 49500 ssh2

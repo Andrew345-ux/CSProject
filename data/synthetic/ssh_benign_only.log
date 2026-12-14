@@ -1,0 +1,12 @@
+Nov  4 08:00:10 lab-ssh-01 sshd[10101]: Accepted publickey for backup_svc from 192.0.2.10 port 49100 ssh2
+Nov  4 08:00:10 lab-ssh-01 sshd[10101]: pam_unix(sshd:session): session opened for user backup_svc(uid=1002) by (uid=0)
+Nov  4 08:05:01 lab-ssh-01 CRON[10120]: (root) CMD (/usr/local/bin/healthcheck.sh)
+Nov  4 08:12:15 lab-ssh-01 sshd[10145]: Failed password for app_user from 192.0.2.21 port 50210 ssh2
+Nov  4 08:12:24 lab-ssh-01 sshd[10145]: Accepted password for app_user from 192.0.2.21 port 50210 ssh2
+Nov  4 08:30:02 lab-ssh-01 sshd[10180]: Accepted publickey for deploy_bot from 192.0.2.30 port 49812 ssh2
+Nov  4 09:01:40 lab-ssh-01 sshd[10210]: Failed password for invalid user lab_opertor from 192.0.2.44 port 51400 ssh2
+Nov  4 09:01:52 lab-ssh-01 sshd[10212]: Accepted password for lab_operator from 192.0.2.44 port 51402 ssh2
+Nov  4 09:45:10 lab-ssh-01 sshd[10250]: Failed password for db_maint from 192.0.2.55 port 52010 ssh2
+Nov  4 09:45:19 lab-ssh-01 sshd[10250]: Failed password for db_maint from 192.0.2.55 port 52010 ssh2
+Nov  4 09:45:31 lab-ssh-01 sshd[10250]: Accepted password for db_maint from 192.0.2.55 port 52010 ssh2
+Nov  4 10:00:00 lab-ssh-01 systemd[1]: Finished Daily apt download activities.
