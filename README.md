@@ -88,11 +88,12 @@ python -m streamlit run app.py --server.address=127.0.0.1
 
 ### Existing development environment
 
-On the original development machine, `~/venv` already contains the project's packages. From the repository root, use that environment directly:
+On the original development machine, `~/venv` already contains the project's packages. Open the project in VS Code (**Terminal → New Terminal**) and activate `~/venv`:
 
 ```bash
-~/venv/bin/python -m pytest -v
-~/venv/bin/python -m streamlit run app.py --server.address=127.0.0.1
+source ~/venv/bin/activate
+python -m pytest -v
+python -m streamlit run app.py --server.address=127.0.0.1
 ```
 
 ## 5. Open, stop and restart the dashboard
@@ -119,7 +120,12 @@ python -m streamlit run app.py --server.address=127.0.0.1
 **macOS/Linux**
 
 ```bash
+# If using a project-local .venv:
 source .venv/bin/activate
+
+# Or on the existing macOS development environment:
+source ~/venv/bin/activate
+
 python -m streamlit run app.py --server.address=127.0.0.1
 ```
 
